@@ -35,6 +35,8 @@ python3 -m http.server
 | `data.js` | Sample catalogue |
 | `zim.js` | Zimbabwe's shelf |
 | `feature.js` | Featured projects |
+| `tour.js` | Site tour |
+| `manifest.json` | App name and icons for home screens |
 
 On this site, Backstage saves changes only in the browser that made them. Its sign-in is a demo, not security.
 
